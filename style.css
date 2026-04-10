@@ -1,0 +1,106 @@
+:root {
+    --vermelho: #682626;
+    --verde: #29794a;
+    --laranja: #614d2c;
+    --roxo: #421f50;
+    --cinza: #7f8c8d;
+    --bg: #ffffff;
+}
+
+* { box-sizing: border-box; }
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 10px;
+    background-color: #f0f0f0;
+}
+
+header h1 {
+    color: var(--vermelho);
+    text-align: center;
+    font-size: 24px;
+    margin-bottom: 20px;
+}
+
+.container {
+    max-width: 500px;
+    margin: 0 auto;
+}
+
+.panel {
+    background: white;
+    padding: 12px;
+    border-radius: 10px;
+    border: 1px solid #ccc;
+    margin-bottom: 12px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+input {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #0e3046;
+    border-radius: 5px;
+    font-size: 16px; /* Evita zoom no iPhone ao focar */
+}
+
+.timer-row {
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.display {
+    font-family: monospace;
+    font-size: 22px;
+    font-weight: bold;
+    width: 40%;
+}
+
+.btn {
+    border: none;
+    border-radius: 8px;
+    color: white;
+    font-weight: bold;
+    font-size: 16px;
+    padding: 15px;
+    cursor: pointer;
+    transition: opacity 0.2s;
+}
+
+.btn:active { opacity: 0.7; }
+
+.btn-parada { background-color: var(--verde); width: 55%; }
+.btn-rcp { background-color: var(--laranja); width: 55%; }
+.btn-adrenalina { background-color: var(--vermelho); width: 55%; }
+
+.action-row {
+    flex-direction: row;
+    gap: 10px;
+}
+
+.action-row input { flex: 1; }
+.btn-med { background-color: var(--roxo); }
+.btn-choque { background-color: #ecf0f1; color: rgb(255, 255, 255); border: 1px solid #ccc; }
+
+.btn-finalizar { background-color: #3f1410; width: 100%; margin-top: 5px; }
+.btn-reset { background-color: var(--cinza); width: 100%; margin-top: 10px; margin-bottom: 20px;}
+
+.log-area {
+    background: white;
+    padding: 15px;
+    border-radius: 10px;
+    border: 1px solid #ccc;
+    min-height: 150px;
+}
+
+#log-content {
+    font-family: monospace;
+    font-size: 14px;
+    white-space: pre-wrap;
+    max-height: 200px;
+    overflow-y: auto;
+}

@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Sistema de Parada - Emergência</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>SISTEMA PARADA</h1>
+    </header>
+
+    <main class="container">
+        <div class="panel">
+            <input type="text" id="responsavel" placeholder="Nome do responsável pela ação">
+            <input type="text" id="equipe" placeholder="Nome da equipe/unidade">
+        </div>
+
+        <div class="panel timer-row">
+            <div class="display" id="display-parada">00:00:00</div>
+            <button class="btn btn-parada" id="btn-parada">Start Parada</button>
+        </div>
+
+        <div class="panel timer-row">
+            <div class="display" id="display-rcp">00:00:00</div>
+            <button class="btn btn-rcp" id="btn-rcp">Start RCP</button>
+        </div>
+
+        <div class="panel timer-row">
+            <div class="display" id="display-adrenalina">00:00:00</div>
+            <button class="btn btn-adrenalina" id="btn-adrenalina">Adrenalina</button>
+        </div>
+
+        <div class="panel action-row">
+            <input type="text" id="outra-med" placeholder="Outra medicação (Ex: Amio)">
+            <button class="btn btn-med" id="btn-reg-med">Registrar Med.</button>
+        </div>
+
+        <div class="panel action-row">
+            <input type="number" id="joules" placeholder="Joules">
+            <button class="btn btn-choque" id="btn-choque">Choque</button>
+        </div>
+
+        <button class="btn btn-finalizar" id="btn-finalizar">Finalizar Parada</button>
+        <button class="btn btn-reset" id="btn-reset">Resetar</button>
+
+        <div class="log-area">
+            <h3>Log de Eventos</h3>
+            <div id="log-content">Aguardando início...</div>
+        </div>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
